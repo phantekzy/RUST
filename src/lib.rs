@@ -27,6 +27,8 @@ fn returns_summarizable(switch: bool) -> impl Summary {
             retweet: true,
         }
     }
+    // Returning eiter a NewsArticle or a Tweet isn't allowed due to restrictions around how the
+    // impl Trait syntax is implemented in the compiler.
 }
 pub trait Summary {
     fn summarize_author(&self) -> String;
