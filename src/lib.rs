@@ -9,7 +9,9 @@ fn _returns_summarizable() -> impl Summary {
         content: String::from("How to code in Rust"),
         reply: false,
         retweet: true,
-    }
+    } // By using impl Summary for the return type, we specify that the _returns_summarizable
+    // function returns some type that implements the Summary trait without naming the concrete
+    // type
 }
 pub trait Summary {
     fn summarize_author(&self) -> String;
