@@ -11,7 +11,8 @@ fn _returns_summarizable() -> impl Summary {
         retweet: true,
     } // By using impl Summary for the return type, we specify that the _returns_summarizable
     // function returns some type that implements the Summary trait without naming the concrete
-    // type
+    // type. In this case, _returns_summarizable returns a Tweet, but the code calling this function
+    // doen't know that.
 }
 pub trait Summary {
     fn summarize_author(&self) -> String;
