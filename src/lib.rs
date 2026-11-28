@@ -28,7 +28,8 @@ fn returns_summarizable(switch: bool) -> impl Summary {
         }
     }
     // Returning eiter a NewsArticle or a Tweet isn't allowed due to restrictions around how the
-    // impl Trait syntax is implemented in the compiler.
+    // impl Trait syntax is implemented in the compiler. We will cover how to write a function with
+    // this behavior later.
 }
 pub trait Summary {
     fn summarize_author(&self) -> String;
