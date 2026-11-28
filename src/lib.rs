@@ -14,7 +14,8 @@ fn _returns_summarizable() -> impl Summary {
     // type. In this case, _returns_summarizable returns a Tweet, but the code calling this function
     // doen't know that.
     // The ability to return a type that is only specified by the trait it implements is especially
-    // useful in the context of closures and iterators,
+    // useful in the context of closures and iterators, which we cover soon. Closures and iterators
+    // create types that only the compiler knows or types that are very long to specify.
 }
 pub trait Summary {
     fn summarize_author(&self) -> String;
