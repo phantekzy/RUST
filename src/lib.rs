@@ -13,6 +13,8 @@ fn _returns_summarizable() -> impl Summary {
     // function returns some type that implements the Summary trait without naming the concrete
     // type. In this case, _returns_summarizable returns a Tweet, but the code calling this function
     // doen't know that.
+    // The ability to return a type that is only specified by the trait it implements is especially
+    // useful in the context of closures and iterators,
 }
 pub trait Summary {
     fn summarize_author(&self) -> String;
