@@ -20,7 +20,12 @@ fn returns_summarizable(switch: bool) -> impl Summary {
             content: String::from("test"),
         }
     } else {
-        Tweet {}
+        Tweet {
+            username: String::from("test"),
+            content: String::from("test"),
+            reply: false,
+            retweet: true,
+        }
     }
 }
 pub trait Summary {
