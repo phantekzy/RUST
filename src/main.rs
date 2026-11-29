@@ -6,6 +6,7 @@
 // std::cmp::PartialOrd, We need to specify PartialOrd in the trait bounds for T so the largest
 // function can work on slices of any type that we can compare. We don't need to bring PartialOrd into
 // scope because it's in the prelude.
+// This time when we compile the code, we get a different set of errors :
 fn largest<T: PartialOrd>(list: &[T]) -> T {
     let mut largest = list[0];
     for &item in list.iter() {
