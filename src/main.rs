@@ -1,4 +1,4 @@
-// Chapter 10 : Generic types ,traits , and lifetimes
+// Fixing the largest function with trait bounds
 //
 // Main function
 fn main() {}
