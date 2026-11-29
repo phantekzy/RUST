@@ -7,15 +7,7 @@
 // function can work on slices of any type that we can compare. We don't need to bring PartialOrd into
 // scope because it's in the prelude.
 // This time when we compile the code, we get a different set of errors :
-fn largest<T: PartialOrd>(list: &[T]) -> T {
-    let mut largest = list[0];
-    for &item in list.iter() {
-        if item > largest {
-            largest = item;
-        }
-    }
-    largest
-} // The key line in this error is cannot move out of type[T], a non-copy slice. with our
+
 // non-generic version of the largest function, we were only trying to find the largest i32 or
 // char. As discussed in "Stack-only Data: Copy", types like i32 and char that have a known size can
 // be stored on the stack, so they implement the copy trait. But when we made the largest function
@@ -24,6 +16,15 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
 // largest variable, resulting in this error.
 // To call this code with only those types that implement the Copy trait, we can add copy to the
 // trait bounds of T! like this
+fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
+    let mut largest = list[0];
+    for &item in list.iter() {
+        if item > largest {
+            largest = item;
+        }
+    }
+    largest
+}
 
 // Main function
 fn main() {
