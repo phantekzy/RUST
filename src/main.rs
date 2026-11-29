@@ -22,6 +22,8 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
 // generic, it became possible for the list parameter to have types in it that don't implement the
 // Copy trait. Consequently, we wouldn't be able to move the value out of list[0] and into the
 // largest variable, resulting in this error.
+// To call this code with only those types that implement the Copy trait, we can add copy to the
+// trait bounds of T! like this
 
 // Main function
 fn main() {
