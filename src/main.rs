@@ -16,4 +16,7 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
     largest
 }
 // Main function
-fn main() {}
+fn main() {
+    let list = [1, 2, 3, 4, 5];
+    let order = largest(list);
+}
