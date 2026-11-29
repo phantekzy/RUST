@@ -4,7 +4,16 @@
 // In the body of largest, we wanted to compare two values of type T using the greater than
 // operator. Because that operator is defined as a default method on the standard library trait
 // std::cmp::PartialOrd, We need to specify PartialOrd in the trait bounds for T so the largest
-// function can work on slices of any type that we can compare.
-//
+// function can work on slices of any type that we can compare. We don't need to bring PartialOrd into
+// scope because it's in the prelude.
+fn largest<T: PartialOrd>(list: &[T]) -> T {
+    let mut largest = list[0];
+    for &item in list.iter() {
+        if item > largest {
+            largest = item;
+        }
+    }
+    largest
+}
 // Main function
 fn main() {}
