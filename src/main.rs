@@ -15,7 +15,8 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
         }
     }
     largest
-}
+} // The key line in this error is cannot move out of type[T], a non-copy slice.
+
 // Main function
 fn main() {
     let list = [1, 2, 3, 4, 5];
