@@ -17,7 +17,8 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
     largest
 } // The key line in this error is cannot move out of type[T], a non-copy slice. with our
 // non-generic version of the largest function, we were only trying to find the largest i32 or
-// char.
+// char. As discussed in "Stack-only Data: Copy", types like i32 and char that have a known size can
+// be stored on the stack,
 
 // Main function
 fn main() {
