@@ -16,6 +16,7 @@
 // largest variable, resulting in this error.
 // To call this code with only those types that implement the Copy trait, we can add copy to the
 // trait bounds of T! like this
+
 fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
     let mut largest = list[0];
     for &item in list.iter() {
