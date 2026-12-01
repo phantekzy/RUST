@@ -24,19 +24,19 @@
 // Ths code shows the complete code of a generic largest function that will compile as long the
 // types of the values in the slice that we pass into the function implement the PartialOrd and Copy
 // trais , as i32 and char do.
-fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
-    let mut largest = list[0];
-    for &item in list {
-        if item > largest {
-            largest = item;
-        }
-    }
-    largest
-} // A working definition of the largest function that works on any generic type that implements the
+// A working definition of the largest function that works on any generic type that implements the
 // PartialOrd and Copy traits
 // If we don't want to restrict the largest function to the types that implement the Copy trait, we
 // could specify that T has the trait bound Clond instead of Copy.
-//
+fn largest<T: PartialOrd + Clone>(list: &[T]) -> T {
+    let mut largest = list[0].clone();
+    for item in list {
+        if item > &largest {
+            largest = item.clone();
+        }
+    }
+    largest
+}
 //
 //
 // Main function
