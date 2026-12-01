@@ -5,6 +5,8 @@
 // cmp_display method if its inner type T implements the PartialOrd trait that enables comparision
 // and the Display trait that enables printing.
 
+use std::fmt::Display;
+
 // Pair Struct
 struct Pair<T> {
     x: T,
@@ -16,6 +18,19 @@ impl<T> Pair<T> {
         Self { x, y }
     }
 }
+
+impl<T: Display + PartialOrd> Pair<T> {
+    fn cmp_display(&self) {
+        if self.x >= self.y {
+            println!("The largest member is x = {}", self.x);
+        } else if self.x == self.y {
+            println!("Both members are equal");
+        } else {
+            println!("The largest member is y = {}", self.y);
+        }
+    }
+}
+
 // Main function
 fn main() {
     let int_pair = Pair::new(3, 7); // T is i32 -> Pair<i32>
