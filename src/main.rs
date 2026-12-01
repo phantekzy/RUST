@@ -4,7 +4,9 @@
 // a generic type parameter! last time we tried to run that code we had an error
 // ERROR : NOTE : an implementation of std::cmp:PartialOrd might be missing for T
 // In the body of largerst, we wanted to compare two values of type T using the greater than >
-// operator.
+// operator. Because that operator is defined as default method on the standard library trait
+// std::cmp::PartialOrd, we need to specify PartialOrd in the trait bounds for T so the largest
+// function can work on slices of any type that we can compare.
 // Main function
 fn main() {
     let list = [1, 2, 3, 4, 5];
