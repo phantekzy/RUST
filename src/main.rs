@@ -9,6 +9,7 @@
 // function can work on slices of any type that we can compare. We don't need to bring PartialOrd
 // into scope Because it's in the prelude.
 // let's change the signature of largest to look like this :
+fn largest<T: PartialOrd>(list: &[T]) {}
 // Main function
 fn main() {
     let list = [1, 2, 3, 4, 5];
