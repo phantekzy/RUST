@@ -24,6 +24,8 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
 // i32 or char. As discused before , types like i32 and char that have a known size can be stored on
 // the stack, so they implement the Copy trait. But when we made the largest function generic, it
 // became possible for the list parameter to have types in it that don't implement the Copy trait.
+// Conseauently, we wouldn't be able to move the value out of the list[0] and into the largest
+// variable , resulting in this error.
 //
 // Main function
 fn main() {
