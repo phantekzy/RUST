@@ -25,7 +25,7 @@ struct Pair<T> {
 // defined by the ToString trait on any type that implements the Display trait. For example, we can
 // turn integers into their corresponding String values like this because integers implement Display
 // let s = 3.to_string();
-//
+// Blanket Implementations appear in the documentation for the trait in the "implementors" section.
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
