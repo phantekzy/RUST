@@ -34,6 +34,11 @@ fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
     largest
 } // A working definition of the largest function that works on any generic type that implements the
 // PartialOrd and Copy traits
+// If we don't want to restrict the largest function to the types that implement the Copy trait, we
+// could specify that T has the trait bound Clond instead of Copy.
+//
+//
+//
 // Main function
 fn main() {
     let numbers = vec![34, 50, 25, 100, 65];
