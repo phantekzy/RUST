@@ -31,6 +31,8 @@
 // the slice when we want the largest function to have ownership. Using the clone function means
 // we're potentially making more heap allocation in the case of types tjat own heal data like
 // String, and heap allocations can be slow if we're working with large amounts of data.
+// Another way we could implement largest is for the function to return a reference to a T value in
+// the slice .
 fn largest<T: PartialOrd + Clone>(list: &[T]) -> T {
     let mut largest = list[0].clone();
     for item in list {
