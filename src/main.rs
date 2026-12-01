@@ -18,6 +18,8 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
     }
     largest
 } // If we compile we will get a different error !
+// 1. cannot move out of type `[T]`, a non-copy slice
+//
 //
 // Main function
 fn main() {
