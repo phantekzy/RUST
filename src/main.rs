@@ -26,6 +26,8 @@ struct Pair<T> {
 // turn integers into their corresponding String values like this because integers implement Display
 // let s = 3.to_string();
 // Blanket Implementations appear in the documentation for the trait in the "implementors" section.
+// Trait and trait bounds let us write code that uses generic type parameters to reduce duplication
+// but also specify to the compiler that we want the generic type to have particular behavior.
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
