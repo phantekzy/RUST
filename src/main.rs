@@ -17,4 +17,10 @@ impl<T> Pair<T> {
     }
 }
 // Main function
-fn main() {}
+fn main() {
+    let int_pair = Pair::new(3, 7); // T is i32 -> Pair<i32>
+    let str_pair = Pair::new("a", "b"); // T is &str -> Pair<&str>
+
+    println!("{} and {}", int_pair.x, int_pair.y);
+    println!("{} and {}", str_pair.x, str_pair.y);
+}
