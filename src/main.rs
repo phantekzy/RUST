@@ -27,7 +27,8 @@
 // A working definition of the largest function that works on any generic type that implements the
 // PartialOrd and Copy traits
 // If we don't want to restrict the largest function to the types that implement the Copy trait, we
-// could specify that T has the trait bound Clond instead of Copy.
+// could specify that T has the trait bound Clond instead of Copy. Then we could clone each value in
+// the slice when we want the largest function to have ownership.
 fn largest<T: PartialOrd + Clone>(list: &[T]) -> T {
     let mut largest = list[0].clone();
     for item in list {
