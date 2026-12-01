@@ -9,7 +9,7 @@
 // function can work on slices of any type that we can compare. We don't need to bring PartialOrd
 // into scope Because it's in the prelude.
 // let's change the signature of largest to look like this :
-fn largest<T: PartialOrd>(list: &[T]) -> T {
+fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
     let mut largest = list[0];
     for &item in list {
         if item > largest {
@@ -26,6 +26,8 @@ fn largest<T: PartialOrd>(list: &[T]) -> T {
 // became possible for the list parameter to have types in it that don't implement the Copy trait.
 // Conseauently, we wouldn't be able to move the value out of the list[0] and into the largest
 // variable , resulting in this error.
+// To call this code with only those types that implement the Copy trait, we can add Copy to the
+// trait bounds of T!
 //
 // Main function
 fn main() {
