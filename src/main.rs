@@ -10,5 +10,11 @@ struct Pair<T> {
     x: T,
     y: T,
 }
+
+impl<T> Pair<T> {
+    fn new(x: T, y: T) -> Self {
+        Self { x, y }
+    }
+}
 // Main function
 fn main() {}
