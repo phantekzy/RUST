@@ -29,7 +29,8 @@ struct Pair<T> {
 // Trait and trait bounds let us write code that uses generic type parameters to reduce duplication
 // but also specify to the compiler that we want the generic type to have particular behavior.
 // The compiler can then use the trait bound information to check that all the concrete types used
-// with our code provide the correct behavior.
+// with our code provide the correct behavior. In dynamically typed languages, we would get an error
+// at runtime if we called a method on a type that the type didn't implement.
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
