@@ -17,7 +17,9 @@ struct Pair<T> {
 //
 // We can also conditionally implement a trait for any type that implements another trait.
 // Implementations of a trait on any type that satisfies the trait bounds are called blanket
-// Implementations and are extensively used in the Rust standard library.
+// Implementations and are extensively used in the Rust standard library. For example, the standard
+// library implements the ToString trait on any type that implements the Display trait. The impl
+// block in the standard library looks similar to this code :
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
