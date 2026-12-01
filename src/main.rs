@@ -9,15 +9,8 @@
 // function can work on slices of any type that we can compare. We don't need to bring PartialOrd
 // into scope Because it's in the prelude.
 // let's change the signature of largest to look like this :
-fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
-    let mut largest = list[0];
-    for &item in list {
-        if item > largest {
-            largest = item;
-        }
-    }
-    largest
-} // If we compile we will get a different error !
+
+// If we compile we will get a different error !
 // 1. cannot move out of type `[T]`, a non-copy slice
 // The key line in this error is cannot move out of type [T], a non-copy slice.
 // With our non generic versions of the largest function, we were only trying to find the largest
@@ -28,7 +21,19 @@ fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
 // variable , resulting in this error.
 // To call this code with only those types that implement the Copy trait, we can add Copy to the
 // trait bounds of T!
-//
+// Ths code shows the complete code of a generic largest function that will compile as long the
+// types of the values in the slice that we pass into the function implement the PartialOrd and Copy
+// trais , as i32 and char do.
+fn largest<T: PartialOrd + Copy>(list: &[T]) -> T {
+    let mut largest = list[0];
+    for &item in list {
+        if item > largest {
+            largest = item;
+        }
+    }
+    largest
+} // A working definition of the largest function that works on any generic type that implements the
+// PartialOrd and Copy traits
 // Main function
 fn main() {
     let numbers = vec![34, 50, 25, 100, 65];
