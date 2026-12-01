@@ -32,9 +32,20 @@ impl<T: Display + PartialOrd> Pair<T> {
 }
 // Main function
 fn main() {
-    let int_pair = Pair::new(3, 7); // T is i32 -> Pair<i32>
-    let str_pair = Pair::new("a", "b"); // T is &str -> Pair<&str>
+    let int_pair = Pair::new(3, 7);
+    let str_pair = Pair::new("a", "b");
 
     println!("{} and {}", int_pair.x, int_pair.y);
+
+    let p1 = Pair::new(10, 4);
+    p1.cmp_display();
+
+    let p2 = Pair::new(3, 9);
+    p2.cmp_display();
+
+    let p3 = Pair::new("rust", "rust");
+    p3.cmp_display();
+
+    let _p4 = Pair::new(vec![1, 2], vec![3, 4]);
     println!("{} and {}", str_pair.x, str_pair.y);
 }
