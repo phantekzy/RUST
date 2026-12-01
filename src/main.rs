@@ -33,7 +33,8 @@ struct Pair<T> {
 // at runtime if we called a method on a type that the type didn't implement. But Rust moves these
 // errors to compile time so we're forced to fix the problems before our code is even able to run.
 // Additionally we don't have to write code that checks for behavior at runtime because we already
-// checked at compile time.
+// checked at compile time. Doing so improves performance without having to give up the flexibility
+// of generics.
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
