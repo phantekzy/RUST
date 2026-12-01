@@ -33,7 +33,8 @@
 // String, and heap allocations can be slow if we're working with large amounts of data.
 // Another way we could implement largest is for the function to return a reference to a T value in
 // the slice . if we change the return type into &T instead of T, thereby changing the body of the
-// function to return a reference,
+// function to return a reference, we wouldn't need the Clone or copy trait bounds and we could
+// avoid heap allocations
 fn largest<T: PartialOrd + Clone>(list: &[T]) -> T {
     let mut largest = list[0].clone();
     for item in list {
