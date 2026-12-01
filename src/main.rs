@@ -11,6 +11,12 @@
 // let's change the signature of largest to look like this :
 fn largest<T: PartialOrd>(list: &[T]) -> T {
     let mut largest = list[0];
+    for &item in list {
+        if item > largest {
+            largest = item;
+        }
+    }
+    largest
 } // If we compile we will get a different error !
 //
 // Main function
