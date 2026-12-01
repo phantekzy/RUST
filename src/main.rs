@@ -3,6 +3,8 @@
 // bound, let's return to an example we hadf to fix the definition of the largest function that uses
 // a generic type parameter! last time we tried to run that code we had an error
 // ERROR : NOTE : an implementation of std::cmp:PartialOrd might be missing for T
+// In the body of largerst, we wanted to compare two values of type T using the greater than >
+// operator.
 // Main function
 fn main() {
     let list = [1, 2, 3, 4, 5];
