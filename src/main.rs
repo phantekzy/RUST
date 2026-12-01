@@ -10,5 +10,12 @@
 // into scope Because it's in the prelude.
 // let's change the signature of largest to look like this :
 fn largest<T: PartialOrd>(list: &[T]) -> T {} // If we compile we will get a different error !
+//
 // Main function
-fn main() {}
+fn main() {
+    let numbers = vec![34, 50, 25, 100, 65];
+    println!("Largest number: {}", largest(&numbers));
+
+    let chars = vec!['y', 'm', 'a', 'q'];
+    println!("Largest char: {}", largest(&chars));
+}
