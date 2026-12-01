@@ -35,6 +35,8 @@ struct Pair<T> {
 // Additionally we don't have to write code that checks for behavior at runtime because we already
 // checked at compile time. Doing so improves performance without having to give up the flexibility
 // of generics.
+// Another kind of generic that we've already been using is called lifetimes. Rather than ensuring
+// that a type has the behavior we want,
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
