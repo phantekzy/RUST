@@ -22,7 +22,8 @@ struct Pair<T> {
 // block in the standard library looks similar to this code :
 // impl<T: Display> ToString for T {}
 // Because the standard library has his blanket Implementation, we can call the to_string method
-// defined by the ToString trait on any type that implements the Display trait.
+// defined by the ToString trait on any type that implements the Display trait. For example, we can
+// turn integers into their corresponding String values like this because integers implement Display
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
