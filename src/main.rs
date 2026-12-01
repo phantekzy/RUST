@@ -35,11 +35,11 @@
 // the slice . if we change the return type into &T instead of T, thereby changing the body of the
 // function to return a reference, we wouldn't need the Clone or copy trait bounds and we could
 // avoid heap allocations
-fn largest<T: PartialOrd + Clone>(list: &[T]) -> T {
-    let mut largest = list[0].clone();
+fn largest<T: PartialOrd>(list: &[T]) -> &T {
+    let mut largest = &list[0];
     for item in list {
-        if item > &largest {
-            largest = item.clone();
+        if item > largest {
+            largest = item
         }
     }
     largest
