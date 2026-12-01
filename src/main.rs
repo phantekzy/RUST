@@ -15,7 +15,9 @@ struct Pair<T> {
 
 // Conditionally implement methods on a generic type depending on trait bounds
 //
-// We can also conditionally implement a trait for any type that implements another trait .
+// We can also conditionally implement a trait for any type that implements another trait.
+// Implementations of a trait on any type that satisfies the trait bounds are called blanket
+// Implementations and are extensively used in the Rust standard library.
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
