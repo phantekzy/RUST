@@ -14,6 +14,8 @@ struct Pair<T> {
 }
 
 // Conditionally implement methods on a generic type depending on trait bounds
+//
+// We can also conditionally implement a trait for any type that implements another trait .
 
 impl<T> Pair<T> {
     fn new(x: T, y: T) -> Self {
