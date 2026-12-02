@@ -12,7 +12,15 @@
 //
 // Preventing Dangling References with Lifetimes
 // The main aim of lifetimes is to prevent Dangling references, which cause a program to reference
-// data other than the data it's intended to reference.
+// data other than the data it's intended to reference. Consider this program, which has an outer
+// scope and an inner scope :
+//{
+//   let r;
+//}
+//   let x = 5;
+//   r = &x;
+//}
+//   println!("r: {}",r);
 //
 // Main function
 fn main() {}
