@@ -5,11 +5,14 @@
 // Main function
 fn main() {
     {
-        let r;
+        let r; // -------------+-- 'a
         {
-            let x = 5;
-            r = &x;
-        }
-        println!("r:{}", r);
-    }
+            //
+            let x = 5; // -+-- 'b
+            //
+            r = &x; //
+        } // -+
+        //
+        println!("r:{}", r); //
+    } // -------------+
 }
