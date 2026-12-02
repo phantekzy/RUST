@@ -21,6 +21,7 @@
 //   r = &x;
 //}
 //   println!("r: {}",r);
+// An attempt to use a reference whose value has gone out of scope
 //
 // Main function
 fn main() {}
