@@ -22,6 +22,8 @@
 //}
 //   println!("r: {}",r);
 // An attempt to use a reference whose value has gone out of scope
-//
+// NOTE The examples declare variables without givinf them an initial value, so the variable name
+// exists in the outer scope. At first glance, this might appear to be in conflict with Rust's
+// having no null values.
 // Main function
 fn main() {}
