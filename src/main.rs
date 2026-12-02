@@ -27,4 +27,12 @@
 // having no null values. However, if we try to use a variable before giving it a value , we'll get
 // a compile-time error, which shows tht Rust ineed does not allo null values.
 // Main function
-fn main() {}
+fn main() {
+    {
+        let a;
+        {
+            let x = 5;
+            r = &x;
+        }
+        println!("r:{}",r);
+}
