@@ -15,4 +15,5 @@ fn main() {
         //
         println!("r:{}", r); //
     } // -------------+
+    // Annotations of the lifetimes of r and x, named 'a and 'b, respectively
 }
