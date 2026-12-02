@@ -4,4 +4,7 @@
 // should print the longest string is abcd.
 //
 // Main function
-fn main() {}
+fn main() {
+    let string1 = String::from("abcd");
+    let string2 = "xyz";
+}
