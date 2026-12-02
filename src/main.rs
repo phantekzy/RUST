@@ -16,4 +16,6 @@ fn main() {
         println!("r:{}", r); //
     } // -------------+
     // Annotations of the lifetimes of r and x, named 'a and 'b, respectively
+    // Here, we've annotated the lifetime of r with 'a and the life time of x with 'b. As you can
+    // see, the inner 'b block is much smaller than the outer 'a lifetime block.
 }
