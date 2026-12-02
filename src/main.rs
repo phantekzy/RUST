@@ -1,5 +1,7 @@
 // Generic Lifetimes in Functions
-// Let's write a function that returns the longer of two string slices.
+// Let's write a function that returns the longer of two string slices. This function will take two
+// string slices and return a string slice. After we've implemented the longest function, this code
+// should print the longest string is abcd.
 //
 // Main function
 fn main() {}
