@@ -42,4 +42,8 @@ fn main() {
     // of r as a reference to x.. Then the inner scope ends, and we attempt to print the value in r.
     // This code won't compile because the value r is referring to has gone out of scope before we try
     // to use it.
+    // NOTE : 'x' does not live long enough
+    // The variable x doesn't live long enough . The reason is that x will be out of scope when the
+    // inner scope ends. but r is still valid for the outer scope; because its scope is larger, we
+    // say that it "lives longer."
 }
