@@ -5,5 +5,7 @@
 // when the lifetimes of References could be related in a few different ways.
 // Rust requires us to annotate the relationships using generic lifetime parameter to ensure the
 // actual references used at runtime will definitely be valid.
+// The concept of lifetimes is somewhat different from tools in other programming languages,
+// arguably making lifetimes Rust's most distinctive feature.
 // Main function
 fn main() {}
