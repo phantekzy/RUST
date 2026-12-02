@@ -3,4 +3,13 @@
 // valid. This example shows the same code as the last one but with annotations showing the
 // lifetimes of the variables.
 // Main function
-fn main() {}
+fn main() {
+    {
+        let r;
+        {
+            let x = 5;
+            r = &x;
+        }
+        println!("r:{}", r);
+    }
+}
