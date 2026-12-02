@@ -11,6 +11,8 @@
 // familliar with the concepts.
 //
 // Preventing Dangling References with Lifetimes
+// The main aim of lifetimes is to prevent Dangling references, which cause a program to reference
+// data other than the data it's intended to reference.
 //
 // Main function
 fn main() {}
