@@ -17,4 +17,6 @@ fn main() {
         let r = &x;
         println!("r:{}", r);
     } // A valid reference because the data as a longer lifetime than the reference 
+    // Here, x has the lifetime 'b, which in this case is larger than 'a. This means r can reference
+    // x because Rust knows that the reference in r will always be valid while x is valid.
 }
