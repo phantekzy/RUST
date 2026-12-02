@@ -19,5 +19,6 @@ fn main() {
     // Here, we've annotated the lifetime of r with 'a and the life time of x with 'b. As you can
     // see, the inner 'b block is much smaller than the outer 'a lifetime block. At compile time,
     // Rust compares the size of two lifetimes and sees that r has a lifetime of 'a but that it
-    // refers to memory with a lifetime of 'b.
+    // refers to memory with a lifetime of 'b. The program is rejected because
+    // 'b is shorter than 'a: the subject of the reference doesn't live as long as the reference.
 }
