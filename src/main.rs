@@ -13,9 +13,8 @@ fn main() {
     // This example fixes the code so it doesn't have a dangling reference and compiles without any
     // errors.
     {
-        let x = 5; // ------+-- 'b
-        let r = &x; // --+ 'a
-        println!("r:{}", r); //
-        // --+
-    }
+        let x = 5;
+        let r = &x;
+        println!("r:{}", r);
+    } // A valid reference because the data as a longer lifetime than the reference 
 }
