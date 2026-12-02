@@ -9,5 +9,8 @@
 // arguably making lifetimes Rust's most distinctive feature. Although we won't cover lifetimes in
 // their entirety, we will discuss common ways we might encounter lifetimes syntax so we can becom
 // familliar with the concepts.
+//
+// Preventing Dangling References with Lifetimes
+//
 // Main function
 fn main() {}
