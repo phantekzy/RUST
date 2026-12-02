@@ -46,5 +46,6 @@ fn main() {
     // The variable x doesn't live long enough . The reason is that x will be out of scope when the
     // inner scope ends. but r is still valid for the outer scope; because its scope is larger, we
     // say that it "lives longer." If rust allowed this code to work, r would be referencing memory
-    // that was deallocated when x went out of scope,
+    // that was deallocated when x went out of scope, and anything we tried to do with r wouldn't
+    // work correctly.
 }
