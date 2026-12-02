@@ -10,4 +10,12 @@ fn main() {
     // Rust compares the size of two lifetimes and sees that r has a lifetime of 'a but that it
     // refers to memory with a lifetime of 'b. The program is rejected because
     // 'b is shorter than 'a: the subject of the reference doesn't live as long as the reference.
+    // This example fixes the code so it doesn't have a dangling reference and compiles without any
+    // errors.
+    {
+        let x = 5; // ------+-- 'b
+        let r = &x; // --+ 'a
+        println!("r:{}", r); //
+        // --+
+    }
 }
