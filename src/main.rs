@@ -25,6 +25,6 @@
 // NOTE The examples declare variables without givinf them an initial value, so the variable name
 // exists in the outer scope. At first glance, this might appear to be in conflict with Rust's
 // having no null values. However, if we try to use a variable before giving it a value , we'll get
-// a compile-time error,
+// a compile-time error, which shows tht Rust ineed does not allo null values.
 // Main function
 fn main() {}
