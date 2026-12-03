@@ -18,7 +18,9 @@ fn longest(x: &str, y: &str) -> &str {
 // reference to x and the else block returns a reference to y!
 // When we're defining this function, we don't know the concrete values that will be passed into
 // this function, so we don't know whether the if case or the else case will execute. We also don't
-// know the concrete lifetimes of the references that will be passed in,
+// know the concrete lifetimes of the references that will be passed in, so we can't look at the
+// scopes as we did in the past examples to determine wheter the refernece we return will always be
+// valid.
 
 //
 // Main function
