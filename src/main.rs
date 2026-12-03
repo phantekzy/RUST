@@ -17,7 +17,8 @@ fn longest(x: &str, y: &str) -> &str {
 // Actually, we don't know either, because the if block in the body of this function returns a
 // reference to x and the else block returns a reference to y!
 // When we're defining this function, we don't know the concrete values that will be passed into
-// this function, so we don't know whether the if case or the else case will execute.
+// this function, so we don't know whether the if case or the else case will execute. We also don't
+// know the concrete lifetimes of the references that will be passed in,
 
 //
 // Main function
