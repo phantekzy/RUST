@@ -10,7 +10,7 @@ fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 } // An implementation of the longest function that returns the longer of two string slices but does
 // not yet compile. Instead we get the following error that talks about Lifetimes :
-// expected named lifetime parameter
+// ----  expected named lifetime parameter -----
 
 //
 // Main function
