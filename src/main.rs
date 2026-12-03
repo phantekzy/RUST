@@ -10,7 +10,9 @@
 // Most people use the name 'a.
 // We place lifetime parameter annotation after the & of a reference, using a space to separate the
 // annotation from the reference's type.
-// Here are some examples: a reference to an i32 without a lifetime parameter
+// Here are some examples: a reference to an i32 without a lifetime parameter, a reference to an i32
+// that has a lifetime parameter names 'a, and a mutable reference to an i32 that also has the
+// lifetime 'a.
 //
 // Main function
 fn main() {}
