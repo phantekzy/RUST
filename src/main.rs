@@ -5,6 +5,7 @@
 // brackets between the function name and the parameter list.
 // The constraint we want to express in this signature is that all the references in the parameters
 // and the return value must have the same lifetime.
+// We'll name the lifetime 'a and then add it to each reference :
 //
 // Main function
 fn main() {}
