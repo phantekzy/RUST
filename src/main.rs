@@ -13,6 +13,8 @@
 // Here are some examples: a reference to an i32 without a lifetime parameter, a reference to an i32
 // that has a lifetime parameter names 'a, and a mutable reference to an i32 that also has the
 // lifetime 'a.
-//
+// &i32 => a reference
+// &'a  => a reference with an explicit lifetime
+// &'a mut i32 => a mutable reference with an explicit lifetime
 // Main function
 fn main() {}
