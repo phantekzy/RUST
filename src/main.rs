@@ -8,6 +8,8 @@
 // Lifetime annotations have a slightly unusual syntax: the names of lifetime parameters must start
 // with a single quote(') and are usually all lowercase and very short, like generic types.
 // Most people use the name 'a.
+// We place lifetime parameter annotation after the & of a reference, using a space to separate the
+// annotation from the reference's type.
 //
 // Main function
 fn main() {}
