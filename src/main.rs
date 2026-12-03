@@ -8,7 +8,9 @@
 // slices of a String as well as string literals.
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
-}
+} // An implementation of the longest function that returns the longer of two string slices but does
+// not yet compile
+//
 // Main function
 fn main() {
     let string1 = String::from("abcd");
