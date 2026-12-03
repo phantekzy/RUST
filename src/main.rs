@@ -22,6 +22,8 @@ fn longest(x: &str, y: &str) -> &str {
 // scopes as we did in the past examples to determine wheter the refernece we return will always be
 // valid. The borrow checker can't determine this either, because it doesn't know how the lifetimes
 // of x and y relate to the lifetime of the return value.
+// To fix this error, we'll add generic lifetime parameters that define the relationship between the
+// references so the borrow checker can perform its analysis.
 
 //
 // Main function
