@@ -6,6 +6,8 @@
 // The constraint we want to express in this signature is that all the references in the parameters
 // and the return value must have the same lifetime.
 // We'll name the lifetime 'a and then add it to each reference :
-//
+fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
+    if x.len() > y.len() { x } else { y }
+}
 // Main function
 fn main() {}
