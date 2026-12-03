@@ -17,6 +17,8 @@
 // &'a  => a reference with an explicit lifetime
 // &'a mut i32 => a mutable reference with an explicit lifetime
 // One lifetime annotation by itself doesn't have much meaning , because the annotatiions are meant
-// to tell Rust how generic lifetime parameters of multiple references relate to each other.
+// to tell Rust how generic lifetime parameters of multiple references relate to each other. For
+// example, let's say we have a function with the parameter first that is a reference to an i32 wil
+// lifetime 'a.
 // Main function
 fn main() {}
