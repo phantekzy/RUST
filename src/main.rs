@@ -20,7 +20,8 @@ fn longest(x: &str, y: &str) -> &str {
 // this function, so we don't know whether the if case or the else case will execute. We also don't
 // know the concrete lifetimes of the references that will be passed in, so we can't look at the
 // scopes as we did in the past examples to determine wheter the refernece we return will always be
-// valid.
+// valid. The borrow checker can't determine this either, because it doesn't know how the lifetimes
+// of x and y relate to the lifetime of the return value.
 
 //
 // Main function
