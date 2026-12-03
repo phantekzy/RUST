@@ -6,7 +6,7 @@
 // describe the relationships of the lifetimes of multiple references to each other without
 // affecting the lifetimes.
 // Lifetime annotations have a slightly unusual syntax: the names of lifetime parameters must start
-// with a single quote(') and are usually all lowercase and very short,
+// with a single quote(') and are usually all lowercase and very short, like generic types.
 //
 // Main function
 fn main() {}
