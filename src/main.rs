@@ -7,6 +7,7 @@
 // affecting the lifetimes.
 // Lifetime annotations have a slightly unusual syntax: the names of lifetime parameters must start
 // with a single quote(') and are usually all lowercase and very short, like generic types.
+// Most people use the name 'a.
 //
 // Main function
 fn main() {}
