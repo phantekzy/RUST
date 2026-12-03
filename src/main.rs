@@ -13,3 +13,4 @@ fn main() {
     let result = longest(string1.as_str(), string2);
     println!("The longest string is {result}");
 }
+// A main function that calls the longest function to find the longest of two string slices
