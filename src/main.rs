@@ -20,6 +20,7 @@
 // to tell Rust how generic lifetime parameters of multiple references relate to each other. For
 // example, let's say we have a function with the parameter first that is a reference to an i32 wil
 // lifetime 'a. The function also has another parameter named second that is another reference to an
-// i32 that also has the lifetime 'a.
+// i32 that also has the lifetime 'a. The lifetime annotations indicate that the references first
+// and second must both live as long  as that generic lifetime.
 // Main function
 fn main() {}
