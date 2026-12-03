@@ -3,6 +3,8 @@
 // string slices and return a string slice. After we've implemented the longest function, this code
 // should print the longest string is abcd.
 //
+// NOTE we want the function to take string slices, which are references, because we don't want the
+// longest function to take ownership of its parameters.
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
