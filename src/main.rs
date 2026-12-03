@@ -14,6 +14,8 @@ fn longest(x: &str, y: &str) -> &str {
 // help: consider introducing a named lifetime parameter
 // The help text reveals that the return type needs a generic lifetime parameter on it because Rust
 // can't tell wheter the reference being returned refers to x or y.
+// Actually, we don't know either, because the if block in the body of this function returns a
+// reference to x and the else block returns a reference to y!
 
 //
 // Main function
