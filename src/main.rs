@@ -11,6 +11,9 @@ fn longest(x: &str, y: &str) -> &str {
 } // An implementation of the longest function that returns the longer of two string slices but does
 // not yet compile. Instead we get the following error that talks about Lifetimes :
 // ----  expected named lifetime parameter -----
+// help: consider introducing a named lifetime parameter
+// The help text reveals that the return type needs a generic lifetime parameter on it because Rust
+// can't tell wheter the reference being returned refers to x or y.
 
 //
 // Main function
