@@ -8,6 +8,7 @@
 // We'll name the lifetime 'a and then add it to each reference :
 fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
     if x.len() > y.len() { x } else { y }
-}
+} // The longest function definition specifying that all the references in the signature must have
+// the same lifetime 'a
 // Main function
 fn main() {}
