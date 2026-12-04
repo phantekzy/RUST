@@ -20,6 +20,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // reject any values that don't adhere to these constraints. Note that the longest function doen't
 // need to know exactly how long x and y will live, only that some scope can be substituted for 'a
 // that will satisfy this signature.
+// When annotating  lifetimes in Functions, the annotations go in the function signature, not in the
+// function body.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
