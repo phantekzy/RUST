@@ -10,5 +10,6 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
     if x.len() > y.len() { x } else { y }
 } // The longest function definition specifying that all the references in the signature must have
 // the same lifetime 'a
+// This code should compile and produce the result we want when we use it with the main function
 // Main function
 fn main() {}
