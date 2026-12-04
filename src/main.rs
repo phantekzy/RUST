@@ -24,6 +24,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // function body. Rust can anlyze the code within the function without any help. However, when a
 // function has references to or from code outside that function, it becomes almost impossible for
 // Rust to figure out the lifetimes of the paramerters or return values on its own.
+// The lifetimes might be different each time the function is called . This is why we need to
+// annotate the lifetimes manually.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
