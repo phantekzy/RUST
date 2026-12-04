@@ -18,7 +18,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // we specify the lifetime parameters in this function signature, we're not changing the life time
 // of any values passed in or returned. Rahter, we're specifying that the borrow checker should
 // reject any values that don't adhere to these constraints. Note that the longest function doen't
-// need to know exactly how long x and y will live,
+// need to know exactly how long x and y will live, only that some scope can be substituted for 'a
+// that will satisfy this signature.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
