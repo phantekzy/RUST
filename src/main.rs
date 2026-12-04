@@ -26,6 +26,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // Rust to figure out the lifetimes of the paramerters or return values on its own.
 // The lifetimes might be different each time the function is called . This is why we need to
 // annotate the lifetimes manually.
+// When we pass concrete references to longest, the concrete lifetime that is substitued for 'a is
+// the part of the scope  of x that overlaps with the scope of the y.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
