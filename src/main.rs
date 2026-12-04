@@ -21,7 +21,9 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // need to know exactly how long x and y will live, only that some scope can be substituted for 'a
 // that will satisfy this signature.
 // When annotating  lifetimes in Functions, the annotations go in the function signature, not in the
-// function body.
+// function body. Rust can anlyze the code within the function without any help. However, when a
+// function has references to or from code outside that function, it becomes almost impossible for
+// Rust to figure out the lifetimes of the paramerters or return values on its own.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
