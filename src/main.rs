@@ -12,4 +12,9 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // the same lifetime 'a
 // This code should compile and produce the result we want when we use it with the main function
 // Main function
-fn main() {}
+fn main() {
+    let string1 = String::from("Hello lotfi");
+    let string2 = "hey hey";
+    let result = longest(&string1, string2);
+    println!("The longest string is {}", result);
+}
