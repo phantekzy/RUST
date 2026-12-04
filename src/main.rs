@@ -31,6 +31,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // lifetime 'a will get the concrete lifetime that is equal to the smaller of the lifetimesof x and
 // y. beccause we've annotated the returned reference with the same lifetime parameter 'a, the
 // returned reference will also be valid for the length of the smaller of the lifetimes of x and y.
+// let's look at how the lifetime annotations restrict the longest function by passing in references
+// that have different concrete lifetimes.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
