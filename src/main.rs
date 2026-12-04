@@ -29,7 +29,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // When we pass concrete references to longest, the concrete lifetime that is substitued for 'a is
 // the part of the scope  of x that overlaps with the scope of the y. In other words, the generic
 // lifetime 'a will get the concrete lifetime that is equal to the smaller of the lifetimesof x and
-// y. beccause we've annotated the returned reference with the same lifetime parameter 'a,
+// y. beccause we've annotated the returned reference with the same lifetime parameter 'a, the
+// returned reference will also be valid for the length of the smaller of the lifetimes of x and y.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
