@@ -14,7 +14,9 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // The function signature now tells Rust that for some lifetime 'a, the function takes two
 // parameters, both of which are string slices that live at least as long as lifetime 'a. The
 // function signature also tells Rust that the string slice returned from the function will live at
-// least as long as lifetime 'a.
+// least as long as lifetime 'a. This constraints are what we want Rust to enforce. Remember, when
+// we specify the lifetime parameters in this function signature, we're not changing the life time
+// of any values passed in or returned.
 // Main function
 fn main() {
     let string1 = String::from("Hello lotfi");
