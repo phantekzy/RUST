@@ -49,4 +49,5 @@ fn main() {
     }
     println!("The longest string is {}", result);
     // Attempting to use result after string2 has gone out of scope
+    // When we tru to compile this code, we'll get this error : ^^^^^^^^ borrowed value does not live long enough
 }
