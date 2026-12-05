@@ -48,4 +48,5 @@ fn main() {
         result = longest(&string1, &string2);
     }
     println!("The longest string is {}", result);
+    // Attempting to use result after string2 has gone out of scope
 }
