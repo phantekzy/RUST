@@ -38,7 +38,9 @@ fn main() {
     let string1 = String::from("long string is long");
     let string2 = String::from("xyz");
     let result = longest(&string1, &string2);
-    println!("The longest string is {}", result);
-    // Using the longest function with references to String values that have different concrete
+    println!("The longest string is {}", result); // Using the longest function with references to String values that have different concrete
     // lifetimes
+    // In this example, string1 is valid until the end of hte outer scope, stirng2 is valid until
+    // the end of the inner scope, and result refernecees something that is valid until the end of
+    // the inner scope.
 }
