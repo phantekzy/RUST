@@ -35,6 +35,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // that have different concrete lifetimes.
 // Main function
 fn main() {
+    // Next, let's try an example that shows that the lifetime of the reference in result must be
+    // smaller lifetime of tthe two arguments.
     let string1 = String::from("long string is long");
     let string2 = String::from("xyz");
     let result = longest(&string1, &string2);
