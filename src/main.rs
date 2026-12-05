@@ -36,7 +36,9 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // Main function
 fn main() {
     // Next, let's try an example that shows that the lifetime of the reference in result must be
-    // smaller lifetime of tthe two arguments.
+    // smaller lifetime of tthe two arguments. We'll move the declaration of the result variable
+    // outside the inner scope but leave the assignment of the value to the result variiable inside
+    // the scope with string2.
     let string1 = String::from("long string is long");
     let string2 = String::from("xyz");
     let result = longest(&string1, &string2);
