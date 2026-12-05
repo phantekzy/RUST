@@ -42,7 +42,7 @@ fn main() {
     // Then we'll move the println!("") that uses result outside the inner scope, after the inner
     // scope has ended.
     let string1 = String::from("long string is long");
-    let reuslt;
+    let result;
     {
         let string2 = String::from("xyz");
         result = longest(&string1, &string2);
