@@ -16,4 +16,6 @@ fn main() {
         part: first_sentence,
     };
     println!("Excerpt: {}", excerpt.part)
+    // If we tried to use excerpt after novel was dropped or moved, the compiler would block it
+    // because excerpt.part points into novel's memory.
 }
