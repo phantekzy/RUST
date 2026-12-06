@@ -20,6 +20,8 @@ fn dangling() -> &str {
     s.as_str()
 } // Fails to compile: 's' is dropped when "dangling()" ends
 // Because 's' is owned inside dangling(), its memory is freed when the function returns.
+// Handing out &str pointing to s would leave a dangling reference . To return owneda text instead,
+// return String (Moving ownership out).
 
 // Main function
 fn main() {
