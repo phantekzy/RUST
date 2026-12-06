@@ -54,5 +54,6 @@ fn main() {
     // be valid until the end of the outer scope. Rust knows this because we annotated the lifetimes
     // of the function parameters and return the values using the same lifetime parameter 'a.
     // As humans, wee can look at this code and see that string1 is longer than string2 and
-    // therefore result will contain a reference to string1.
+    // therefore result will contain a reference to string1. Because string1 has not gone out of
+    // scope yet, a reference to string1 will still be valid for the println statement.
 }
