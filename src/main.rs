@@ -19,6 +19,7 @@ fn dangling() -> &str {
     let s = String::from("temporary");
     s.as_str()
 } // Fails to compile: 's' is dropped when "dangling()" ends
+// Because 's' is owned inside dangling(), its memory is freed when the function returns.
 
 // Main function
 fn main() {
