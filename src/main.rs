@@ -10,9 +10,10 @@ struct Excerpt<'a> {
 }
 // Main function
 fn main() {
-    let novel = String::from("Call me Lotfi, Some years ago...");
+    let novel = String::from("Call me Lotfi . Some years ago...");
     let first_sentence = novel.split('.').next().unwrap();
     let excerpt = Excerpt {
         part: first_sentence,
     };
+    println!("Excerpt: {}", excerpt.part)
 }
