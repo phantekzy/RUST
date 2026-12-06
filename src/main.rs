@@ -7,7 +7,8 @@
 // Here four pratical examples showing when lifetimes come and howw they work :
 // 1. Struct holding a reference :
 // If a struct stores a borrowed reference (&str or &i32) instead of owning the data (String or
-// i32),
+// i32),  it must declare a lifetime parameter, that tells Rust the struct instace cannot outlive
+// the data behinf the reference.
 struct Excerpt<'a> {
     part: &'a str,
 }
