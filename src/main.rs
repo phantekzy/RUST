@@ -5,5 +5,8 @@
 // lifetime annotations 'a when multiple references interact and the relationship needs to be clear.
 //
 // Here four pratical examples showing when lifetimes come and howw they work :
+struct Excerpt<'a> {
+    part: &'a str,
+}
 // Main function
 fn main() {}
