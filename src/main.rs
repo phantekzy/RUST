@@ -13,6 +13,12 @@ struct Excerpt<'a> {
     part: &'a str,
 }
 // 2. Dangling References Caught at compiler Time :
+// Lifetimes stop us from returning a reference to local data that gets destroyed at the end of a
+// function.
+fn dangling() -> &str {
+    let s = String::from("temporary");
+    s.as_str()
+} // Fails to compile: 's' is dropped when "dangling()" ends
 
 // Main function
 fn main() {
