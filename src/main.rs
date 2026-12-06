@@ -24,6 +24,12 @@ fn dangling() -> &str {
 // return String (Moving ownership out).
 
 // 3. Single Reference Input (Lifetime Elision) :
+fn first_word(s: &str) -> &str {
+    match s.find(' ') {
+        Some(index) => &s[..index],
+        None => s,
+    }
+}
 
 // Main function
 fn main() {
