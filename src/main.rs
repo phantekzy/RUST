@@ -3,5 +3,7 @@
 // Lifetimes in Rust track how long a reference remails valid so the compiler can prevent dangling
 // pointers. Most of the time, Rust infers them automatically, so we can only write explicit
 // lifetime annotations 'a when multiple references interact and the relationship needs to be clear.
+//
+// Here four pratical examples showing when lifetimes come and howw they work :
 // Main function
 fn main() {}
