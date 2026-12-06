@@ -1,6 +1,7 @@
 // Generic Lifetimes in Functions
 // More Examples about Lifetimes :
 // Lifetimes in Rust track how long a reference remails valid so the compiler can prevent dangling
-// pointers.
+// pointers. Most of the time, Rust infers them automatically, so we can only write explicit
+// lifetime annotations 'a when multiple references interact and the relationship needs to be clear.
 // Main function
 fn main() {}
