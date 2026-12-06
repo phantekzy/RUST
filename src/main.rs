@@ -12,6 +12,8 @@
 struct Excerpt<'a> {
     part: &'a str,
 }
+// 2. Dangling References Caught at compiler Time :
+
 // Main function
 fn main() {
     let novel = String::from("Call me Lotfi . Some years ago...");
