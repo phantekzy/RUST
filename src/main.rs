@@ -5,6 +5,9 @@
 // lifetime annotations 'a when multiple references interact and the relationship needs to be clear.
 //
 // Here four pratical examples showing when lifetimes come and howw they work :
+// 1. Struct holding a reference :
+// If a struct stores a borrowed reference (&str or &i32) instead of owning the data (String or
+// i32),
 struct Excerpt<'a> {
     part: &'a str,
 }
