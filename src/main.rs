@@ -23,6 +23,8 @@ fn dangling() -> &str {
 // Handing out &str pointing to s would leave a dangling reference . To return owneda text instead,
 // return String (Moving ownership out).
 
+// 3. Single Reference Input (Lifetime Elision) :
+
 // Main function
 fn main() {
     let novel = String::from("Call me Lotfi . Some years ago...");
