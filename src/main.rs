@@ -1,4 +1,9 @@
 // Generic Lifetimes in Functions
-// Let's write a funtion that returns the longer of two string slices.
+// Let's write a funtion that returns the longer of two string slices. This function will take two
+// string slices and return a string slice. After we've implemented the longest function, the code
+// in this example should print The longest string is abcd.
+fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
+    if x.len() > y.len() { x } else { y }
+}
 // Main function
 fn main() {}
