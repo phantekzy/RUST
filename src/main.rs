@@ -13,5 +13,6 @@ fn main() {
     println!("The longest string is {}", result);
     // A main function that calls the longest function to find the longer of two string slices.
     // Note that we want the function to take string slices, which are references,because we don't
-    // want the longest function to take ownership of its parameters.
+    // want the longest function to take ownership of its parameters. We want to allow t he function
+    // to accept slices of a String as well string literals.
 }
