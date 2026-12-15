@@ -10,6 +10,8 @@ fn longest<'a>(x: &str, y: &str) -> &str {
 // not yet compile
 // Instead, we get the following errpr that talks about Lifetimes :
 // ^ expected named lifetime parameter
+// To fix this error, we'll add generic lifetime parameters that define the relationship between the
+// references so the borrow checker can perform its analysis.
 
 // Main function
 fn main() {
