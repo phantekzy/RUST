@@ -4,8 +4,7 @@
 // in this example should print The longest string is abcd.
 //
 // If we try to implement the longest function as shown in this example, it won't compile.
-
-fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
+fn longest<'a>(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
 // Main function
