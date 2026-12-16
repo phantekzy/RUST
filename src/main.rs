@@ -1,5 +1,6 @@
 // Lifetime Annotation Syntax :
-fn longest<'a>(x: &str, y: &str) -> &str {
+// Lifetime annotations don't change how log any of the references live.
+fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 
 // Main function
