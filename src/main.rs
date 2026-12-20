@@ -1,5 +1,6 @@
 // Lifetime Annotation Syntax :
-// Lifetime annotations don't change how log any of the references live.
+// Lifetime annotations don't change how log any of the references live. Just as functions can
+// accept any type when the signature specifies a generic type parameter,
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
