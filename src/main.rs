@@ -7,6 +7,8 @@
 // Lifetimes annotations have a slightly unusual syntax: the names of lifetime parameters must start
 // with a single quote and are usually all lowercase and very short, Like generric types. Most
 // people use the name 'a.
+// We place lifetime parameter annotations after the & of a reference , using a space to separate
+// the annotation from the reference's type.
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
