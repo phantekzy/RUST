@@ -9,6 +9,9 @@
 // people use the name 'a.
 // We place lifetime parameter annotations after the & of a reference , using a space to separate
 // the annotation from the reference's type.
+// Here are some examples: a reference to an i32 without a lifetime parameter, a reference to an i32
+// that has a lifetime parameter named 'a, and a mutable reference to an i32 that also has the
+// lifetimes 'a.
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
