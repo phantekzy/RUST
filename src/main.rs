@@ -13,6 +13,8 @@
 // that has a lifetime parameter named 'a, and a mutable reference to an i32 that also has the
 // lifetimes 'a.
 // &i32 -> a reference
+// &'a i32 -> a reference with an explicit lifetime
+// &'a mut i32 -> a mutable reference with an explicit lifetime
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
