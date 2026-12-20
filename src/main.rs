@@ -5,7 +5,8 @@
 // descript the relationships of the lifetimes of multiple references to each other without
 // affectiong the lifetimes.
 // Lifetimes annotations have a slightly unusual syntax: the names of lifetime parameters must start
-// with a single quote and are usually all lowercase and very short,
+// with a single quote and are usually all lowercase and very short, Like generric types. Most
+// people use the name 'a.
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
