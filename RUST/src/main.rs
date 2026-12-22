@@ -17,7 +17,8 @@ ions
 // &'a mut i32 -> a mutable reference with an explicit lifetime
 // Lifetime annotqtions by itself doen't have much meaning, because the annotations
 //  are meant to tell Rust how generic lifetimes of multiple references relate
-// to each other.
+// to each other. For example, let's say we have a function with parameter first
+// that is a referece to an i32 with lifetime 'a.
 
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
