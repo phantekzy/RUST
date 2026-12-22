@@ -1,7 +1,7 @@
 // Lifetime Annotation Syntax :
-// Lifetime annotations don't change how log any of the references live. Just as functions can
-// accept any type when the signature specifies a generic type parameter, functions can accept
-// references with any lifetimes by specifying a generic lifetime parameter. Lifetime annotations
+  // references with any lifetimes by specifying a generic lifetime parameter. Lifetime annota
+ions
+
 // descript the relationships of the lifetimes of multiple references to each other without
 // affectiong the lifetimes.
 // Lifetimes annotations have a slightly unusual syntax: the names of lifetime parameters must start
@@ -15,7 +15,10 @@
 // &i32 -> a reference
 // &'a i32 -> a reference with an explicit lifetime
 // &'a mut i32 -> a mutable reference with an explicit lifetime
-// Testing the vs code 
+// Lifetime annotqtions by itself doen't have much meaning, because the annotations
+//  are meant to tell Rust how generic lifetimes of multiple references relate
+// to each other.
+
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
