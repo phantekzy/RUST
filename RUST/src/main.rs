@@ -4,6 +4,7 @@
 // inside angle brackets between the function namoe and the parameter list.
 // The constrait we want to express in this signature is that all the references in the 
 // parameters and the return value must have the same lifetime.
+// We'll name the lifetime 'a and then add it to each reference
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
