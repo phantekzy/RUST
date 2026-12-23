@@ -18,7 +18,8 @@ ions
 // Lifetime annotqtions by itself doen't have much meaning, because the annotations
 //  are meant to tell Rust how generic lifetimes of multiple references relate
 // to each other. For example, let's say we have a function with parameter first
-// that is a referece to an i32 with lifetime 'a.
+// that is a referece to an i32 with lifetime 'a. The lifetime annotations indicate 
+// that the references first and second must both live as long as that generic lifetime.
 
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
