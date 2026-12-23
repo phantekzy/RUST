@@ -1,7 +1,5 @@
 // Lifetime Annotation Syntax :
-  // references with any lifetimes by specifying a generic lifetime parameter. Lifetime annota
-ions
-
+  // references with any lifetimes by specifying a generic lifetime parameter. Lifetime annotations .
 // descript the relationships of the lifetimes of multiple references to each other without
 // affectiong the lifetimes.
 // Lifetimes annotations have a slightly unusual syntax: the names of lifetime parameters must start
