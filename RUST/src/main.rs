@@ -1,7 +1,9 @@
 // Lifetime annotations in Functions Signatures :
 // Now let's examine lifetime annotations in the context of the longest function
 // As with generc type parameters, we need to declare generic lifetime parameters 
-// inside angle brackets between the function name and the parameter list.
+// inside angle brackets between the function namoe and the parameter list.
+// The constrait we want to express in this signature is that all the references in the 
+// parameters and the return value must have the same lifetime.
 fn longest(x: &str, y: &str) -> &str {
     if x.len() > y.len() { x } else { y }
 }
