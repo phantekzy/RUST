@@ -12,7 +12,11 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 //
 // This code should compile and produce ther esult we want when we use it with the main function.
 // The function signature now tells Rust that for some lifetime 'a, the function takes two
-// parameters, both of which are string slices that live at least as long as lifetime 'a.
+// parameters, both of which are string slices that live at least as long as lifetime 'a. The
+// function signature also tells Rust that the string slice returned from the function will live at
+// least as long as lifetime 'a. These constraits are what we want Rust to enforce. Remember, when
+// we specify the lifetime parameters in this function signature, we're specifying that the borrow
+// checker should reject any values that don't adhere to these constraints.
 
 // Main function
 fn main() {
