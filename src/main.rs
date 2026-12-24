@@ -19,6 +19,7 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // checker should reject any values that don't adhere to these constraints. Note that the longest
 // function doesn't need to know exactly how long x and y will live, only that some scope can be
 // substituted for 'a that will satisfy this signature.
+// When annotating lifetimes in functions, the annotations go in the function signature,
 
 // Main function
 fn main() {
