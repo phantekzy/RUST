@@ -11,6 +11,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // the same lifetime 'a.
 //
 // This code should compile and produce ther esult we want when we use it with the main function.
+// The function signature now tells Rust that for some lifetime 'a, the function takes two
+// parameters, both of which are string slices that live at least as long as lifetime 'a.
 
 // Main function
 fn main() {
