@@ -27,6 +27,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 // annotate the lifetimes manually.
 // When we pass concrete references to longest, the concrete lifetime that is substituted for 'a is
 // the part of the scope of x  that overlaps with the scope of y.
+// In other words, the generic lifetime 'a will get the concrete lifetime that is equal to the
+// smaller of the lifetimes of x and y.
 
 // Main function
 fn main() {
