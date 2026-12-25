@@ -34,6 +34,8 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 
 // Main function
 fn main() {
+    // let's look at how the lifetimes annotations restrict the longest function by passing in
+    // references that have different concrete lifetimes.
     let string1 = String::from("abcd");
     let string2 = "xyz";
     let result = longest(&string1, string2);
