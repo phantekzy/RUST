@@ -45,4 +45,7 @@ fn main() {
         println!("The longest string is {}", result);
     }
     // Using the longest function with references to String values that have different concrete lifetimes
+    // In this example, string1 is valid until the end of the outer scope, string2 is valid until
+    // the end of the inner scope, and result references something that is valid until the end of
+    // the inner scope.
 }
