@@ -48,5 +48,5 @@ fn main() {
     // In this example, string1 is valid until the end of the outer scope, string2 is valid until
     // the end of the inner scope, and result references something that is valid until the end of
     // the inner scope. When we run this code we will see that the borrow checker approves of this
-    // code;
+    // code; it will compile and print the longest string is long string is long.
 }
