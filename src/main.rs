@@ -49,4 +49,7 @@ fn main() {
     // the end of the inner scope, and result references something that is valid until the end of
     // the inner scope. When we run this code we will see that the borrow checker approves of this
     // code; it will compile and print the longest string is long string is long.
+    //
+    // Next, let's try an example that shows that the lifetimes of the reference in result must be
+    // the smaller lifetime of the two arguments.
 }
