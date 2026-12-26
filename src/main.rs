@@ -36,21 +36,7 @@ fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
 
 // Main function
 fn main() {
-    // let's look at how the lifetimes annotations restrict the longest function by passing in
-    // references that have different concrete lifetimes.
-    let string1 = String::from("long string is long");
-    {
-        let string2 = "xyz";
-        let result = longest(&string1, string2);
-        println!("The longest string is {}", result);
-    }
-    // Using the longest function with references to String values that have different concrete lifetimes
-    // In this example, string1 is valid until the end of the outer scope, string2 is valid until
-    // the end of the inner scope, and result references something that is valid until the end of
-    // the inner scope. When we run this code we will see that the borrow checker approves of this
-    // code; it will compile and print the longest string is long string is long.
-    //
-    // Next, let's try an example that shows that the lifetimes of the reference in result must be
+    // let's try an example that shows that the lifetimes of the reference in result must be
     // the smaller lifetime of the two arguments. We'll move the declaration of the result variable
     // outside the inner scope but leave the assignment of the value to the result variable inside
     // the scope with string2.
