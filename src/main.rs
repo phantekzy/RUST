@@ -54,4 +54,6 @@ fn main() {
     // the smaller lifetime of the two arguments. We'll move the declaration of the result variable
     // outside the inner scope but leave the assignment of the value to the result variable inside
     // the scope with string2.
+    // Then we'll move the println! that uses result outside the inner scope, after the inner scope
+    // has ended.
 }
