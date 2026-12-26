@@ -58,5 +58,6 @@ fn main() {
     // reference to string1 will be still valid for the println! statement. However, the compiler
     // can't see that the reference is valid in this case. We've told rust that the lifetime of the
     // reference returned by the longest function is the same as the smaller of the lifetimes of the
-    // references passed in.
+    // references passed in. therefore, the borrow checker disallows the code as possibly having an
+    // invalid references.
 }
