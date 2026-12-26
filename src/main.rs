@@ -56,5 +56,7 @@ fn main() {
     // As humans, we can look at this code and see that string1 is longer than string2 and therefore
     // result will contain a reference to string1. Because string1 has not gone out of scope yet, a
     // reference to string1 will be still valid for the println! statement. However, the compiler
-    // can't see that the reference is valid in this case.
+    // can't see that the reference is valid in this case. We've told rust that the lifetime of the
+    // reference returned by the longest function is the same as the smaller of the lifetimes of the
+    // references passed in.
 }
