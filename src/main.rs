@@ -50,4 +50,6 @@ fn main() {
     }
     println!("The longest string is {}", result); // Attempting to use result after string2 has gone 
     // out of scope.
+    // The error shows that for result to be valid for the println!("") statement, string2 would
+    // need to be valid until the end of the outer scope.
 }
