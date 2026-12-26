@@ -51,5 +51,7 @@ fn main() {
     // code; it will compile and print the longest string is long string is long.
     //
     // Next, let's try an example that shows that the lifetimes of the reference in result must be
-    // the smaller lifetime of the two arguments.
+    // the smaller lifetime of the two arguments. We'll move the declaration of the result variable
+    // outside the inner scope but leave the assignment of the value to the result variable inside
+    // the scope with string2.
 }
