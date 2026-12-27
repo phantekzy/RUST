@@ -10,6 +10,8 @@ fn longest<'a>(x: &'a str, y: &str) -> &'a str {
 // type, but not for the parameter y, because the lifetime y does not have any relationship whith
 // the lifetime of x of the return value.
 // When returning a reference from a function, the lifetime parameter for the return type needs to
-// match  the lifetime parameter for on of the parameters.
+// match  the lifetime parameter for on of the parameters. If the reference returned does not refer
+// to one of the parameters, it must refer to a value created whitin this function, which would ne a
+// dangling reference because the value will go out of scope at the end of the function.
 // Main function
 fn main() {}
