@@ -6,6 +6,7 @@
 // longest function
 fn longest<'a>(x: &'a str, y: &str) -> &'a str {
     x
-}
+} // In this example, we've specified a lifetime parameter 'a for the parameter x and the return
+// type,
 // Main function
 fn main() {}
