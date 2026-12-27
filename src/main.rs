@@ -4,8 +4,8 @@
 // parameter rather than the longest string slice, we wouldn't need to specify a lifetime on the y
 // parameter.
 // longest function
-fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
-    if x.len() > y.len() { x } else { y }
+fn longest<'a>(x: &'a str, y: &str) -> &'a str {
+    x
 }
 // Main function
 fn main() {}
