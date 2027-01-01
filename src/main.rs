@@ -8,4 +8,5 @@ struct ImportantExcerpt<'a> {
 // Main function
 fn main() {
     let novel = String::from("Call me Doudou, Some years ago...");
+    let first_sentence = novel.split('.').next().expect("Could not find a '.");
 }
