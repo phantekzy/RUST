@@ -19,6 +19,8 @@
 fn first_word<'a>(s: &'a str) -> &'a str {}
 // After writing a lot of Rust code, the Rust team found that Rust programmers were entering the
 // same lifetime annotations over and over in particular situations. These situations were
-// predictable and followed a few deterministic patterns.
+// predictable and followed a few deterministic patterns. The develeopers programmed these patterns
+// into the compiler's code so the borrow checker could infer the lifetimes in these situations and
+// wouldn't need explicit annotations.
 // Main function
 fn main() {}
