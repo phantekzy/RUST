@@ -21,6 +21,8 @@ fn longest<'a>(x: &str, y: &str) -> &'a str {
 // fix would be to return an owned data type rather than a reference so the calling function is then
 // responsible for cleaning up the value.
 // Ultimately, lifetime syntax is about connecting the lifetimes of various parameters and return
-// values of functions,
+// values of functions. Once they're connected, Rust has enough information to allow memory-safety
+// operations and disallow operations that would create dangling pointers or otherwise violate
+// memory-safety.
 // Main function
 fn main() {}
