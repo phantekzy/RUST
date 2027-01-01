@@ -14,6 +14,7 @@ fn first_word(s: &str) -> &str {
 } // A function we defined before that compiles without lifetime annotations, even though the
 // parameter and return type are references
 // The reason this function compiles without lifetime annotations is historical: in early versions
-// of Rust,
+// of Rust, this code wouldn't have compiled because every reference needed an explicit lifetime. at
+// that time, the function signature would have been like this :
 // Main function
 fn main() {}
