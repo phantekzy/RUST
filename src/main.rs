@@ -22,5 +22,8 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // predictable and followed a few deterministic patterns. The develeopers programmed these patterns
 // into the compiler's code so the borrow checker could infer the lifetimes in these situations and
 // wouldn't need explicit annotations.
+// This piece of Rust history is relevent because it's possible that more deterministic patterns
+// will emerge and be added to the compiler. In the future, even fewer lifetime annotations might be
+// required.
 // Main function
 fn main() {}
