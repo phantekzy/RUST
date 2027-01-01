@@ -6,6 +6,9 @@
 struct ImportantExcerpt<'a> {
     part: &'a str,
 }
+// The struct has one filed, part, that holds a string slice, which is a reference. As with generic
+// data types, we declare the name of the generic lifetime parameter inside angle brackets after the
+// name of the struct so we can use the lifetime parameter in the body of the struct definition.
 // Main function
 fn main() {
     let novel = String::from("Call me Doudou, Some years ago...");
