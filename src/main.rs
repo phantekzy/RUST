@@ -11,6 +11,8 @@ struct ImportantExcerpt<'a> {
 // name of the struct so we can use the lifetime parameter in the body of the struct definition.
 // This annotation means an instnace of ImportantExcerpt can't outlive the reference it holds in its
 // part field.
+// The main function here creates an instnace of the ImportantExcerpt struct that holds a reference
+// to the first sentence of the String owned by the variable novel.
 // Main function
 fn main() {
     let novel = String::from("Call me Doudou, Some years ago...");
