@@ -9,7 +9,7 @@
 //
 // This attempted implementation of the longest function won't compile :
 // longest function
-fn longest<'a>(x: &'a str, y: &str) -> &'a str {
+fn longest<'a>(x: &str, y: &str) -> &'a str {
     let result = String::from("Really long string");
     result.as_str()
 }
