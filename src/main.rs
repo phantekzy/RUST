@@ -1,3 +1,5 @@
 // Lifetime Annotations in Struct Definitions :
+// It is possible for structs to hold references, But in that case we would need to add a lifetime
+// annotation on every reference in the struct's definition.
 // Main function
 fn main() {}
