@@ -13,5 +13,7 @@ fn first_word(s: &str) -> &str {
     &s[..]
 } // A function we defined before that compiles without lifetime annotations, even though the
 // parameter and return type are references
+// The reason this function compiles without lifetime annotations is historical: in early versions
+// of Rust,
 // Main function
 fn main() {}
