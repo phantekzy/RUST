@@ -15,6 +15,8 @@ fn longest<'a>(x: &str, y: &str) -> &'a str {
 } // Even though we've specified a lifetime parameter 'a for the return type, this implementation
 // will fail to compile because the return value lifetime is not related to the lifetime of the
 // parameters at all.
-
+// The problem is that result goes out of scope and gets cleaned up at the end of the longest
+// function. We're also trying to return a reference to result from the function. There is no way we
+// can specify lifetime parameters that would change the dangling reference,
 // Main function
 fn main() {}
