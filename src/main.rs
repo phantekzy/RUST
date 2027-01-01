@@ -20,5 +20,7 @@ fn longest<'a>(x: &str, y: &str) -> &'a str {
 // can specify lifetime parameters that would change the dangling referencer. In this case, the best
 // fix would be to return an owned data type rather than a reference so the calling function is then
 // responsible for cleaning up the value.
+// Ultimately, lifetime syntax is about connecting the lifetimes of various parameters and return
+// values of functions,
 // Main function
 fn main() {}
