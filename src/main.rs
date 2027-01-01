@@ -11,6 +11,7 @@ fn first_word(s: &str) -> &str {
         }
     }
     &s[..]
-}
+} // A function we defined before that compiles without lifetime annotations, even though the
+// parameter and return type are references
 // Main function
 fn main() {}
