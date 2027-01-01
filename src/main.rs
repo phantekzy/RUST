@@ -9,6 +9,8 @@ struct ImportantExcerpt<'a> {
 // The struct has one filed, part, that holds a string slice, which is a reference. As with generic
 // data types, we declare the name of the generic lifetime parameter inside angle brackets after the
 // name of the struct so we can use the lifetime parameter in the body of the struct definition.
+// This annotation means an instnace of ImportantExcerpt can't outlive the reference it holds in its
+// part field.
 // Main function
 fn main() {
     let novel = String::from("Call me Doudou, Some years ago...");
