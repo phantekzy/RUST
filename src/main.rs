@@ -25,5 +25,6 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // This piece of Rust history is relevent because it's possible that more deterministic patterns
 // will emerge and be added to the compiler. In the future, even fewer lifetime annotations might be
 // required.
+// The patterns programmed into Rust's analysis of references are called lifetime elision rules.
 // Main function
 fn main() {}
