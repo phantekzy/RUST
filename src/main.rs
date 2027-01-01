@@ -6,6 +6,8 @@
 // match the lifetime parameter for one of the parameters. If the reference returned does not refer
 // to one of the parameters, it must refer to a value created within this function, which would be a
 // dangling reference because the value will go out of scope at the end of the function.
+//
+// This attempted implementation of the longest function won't compile :
 // longest function
 fn longest<'a>(x: &'a str, y: &str) -> &'a str {
     let result = String::from("Really long string");
