@@ -17,9 +17,6 @@ fn longest<'a>(x: &'a str, y: &str) -> &'a str {
     let result = String::from("Really long string");
     result.as_str()
 }
-// Here, even though we've specified a lifetime parameter 'a for the return type, this
-// implementation will fail to compile because the return value lifetime is not related to the
-// lifetime of the parameters at all.
 
 // Main function
 fn main() {}
