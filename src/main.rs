@@ -3,15 +3,15 @@
 // parameters for functions or structs that use references.
 // However, we had in the past a function that compiles without lifetime annotation :
 // First word function :
-fn first_word(s: &str) -> &str {
-    let bytes = s.as_bytes();
-    for (i, &item) in bytes.iter().enumerate() {
-        if item == b' ' {
-            return &s[0..1];
-        }
-    }
-    &s[..]
-} // A function we defined before that compiles without lifetime annotations, even though the
+// fn first_word(s: &str) -> &str {
+//     let bytes = s.as_bytes();
+//     for (i, &item) in bytes.iter().enumerate() {
+//         if item == b' ' {
+//             return &s[0..1];
+//         }
+//     }
+//     &s[..]
+// } // A function we defined before that compiles without lifetime annotations, even though the
 // parameter and return type are references
 // The reason this function compiles without lifetime annotations is historical: in early versions
 // of Rust, this code wouldn't have compiled because every reference needed an explicit lifetime. at
