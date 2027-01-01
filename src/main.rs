@@ -12,7 +12,10 @@ struct ImportantExcerpt<'a> {
 // This annotation means an instnace of ImportantExcerpt can't outlive the reference it holds in its
 // part field.
 // The main function here creates an instnace of the ImportantExcerpt struct that holds a reference
-// to the first sentence of the String owned by the variable novel.
+// to the first sentence of the String owned by the variable novel. The data in novel exists before
+// the ImportantExcerpt instance is created. In addition, novel doesn't go out of scope until after
+// the ImportantExcerpt goes out of scope, so the refenrece in the ImportantExcerpt instnace is
+// valid.
 // Main function
 fn main() {
     let novel = String::from("Call me Doudou, Some years ago...");
