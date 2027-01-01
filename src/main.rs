@@ -13,7 +13,7 @@
 // dangling reference because the value will go out of scope at the end of the function.
 
 // longest function
-fn longest<'a>(x: &str, y: &str) -> &'a str {
+fn longest<'a>(x: &'a str, y: &str) -> &'a str {
     let result = String::from("Really long string");
     result.as_str()
 }
