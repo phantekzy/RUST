@@ -6,4 +6,6 @@ struct ImportantExcerpt<'a> {
     part: &'a str,
 }
 // Main function
-fn main() {}
+fn main() {
+    let novel = String::from("Call me Doudou, Some years ago...");
+}
