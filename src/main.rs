@@ -26,5 +26,7 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // will emerge and be added to the compiler. In the future, even fewer lifetime annotations might be
 // required.
 // The patterns programmed into Rust's analysis of references are called lifetime elision rules.
+// These aren't rules for programmers to follow; they're a set of particular cases that the compiler
+// will consider, and if our code fits these cases, we don't need to write the lifetimes explicitly.
 // Main function
 fn main() {}
