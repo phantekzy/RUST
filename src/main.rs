@@ -17,6 +17,8 @@ fn longest<'a>(x: &str, y: &str) -> &'a str {
 // parameters at all.
 // The problem is that result goes out of scope and gets cleaned up at the end of the longest
 // function. We're also trying to return a reference to result from the function. There is no way we
-// can specify lifetime parameters that would change the dangling reference,
+// can specify lifetime parameters that would change the dangling referencer. In this case, the best
+// fix would be to return an owned data type rather than a reference so the calling function is then
+// responsible for cleaning up the value.
 // Main function
 fn main() {}
