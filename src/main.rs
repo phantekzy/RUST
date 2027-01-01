@@ -17,5 +17,8 @@
 // of Rust, this code wouldn't have compiled because every reference needed an explicit lifetime. at
 // that time, the function signature would have been like this :
 fn first_word<'a>(s: &'a str) -> &'a str {}
+// After writing a lot of Rust code, the Rust team found that Rust programmers were entering the
+// same lifetime annotations over and over in particular situations. These situations were
+// predictable and followed a few deterministic patterns.
 // Main function
 fn main() {}
