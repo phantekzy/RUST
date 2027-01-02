@@ -43,6 +43,7 @@
 // The second rule applies because there is exactly one input lifetime.
 // The second rule specifies that the lifetime of the one input parameter gets assigned to the
 // output lifetime, so the signature is now this :
+//  fn first_word<'a>(s:&'a str) -> &'a str{}
 //
 // Main function
 fn main() {}
