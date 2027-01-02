@@ -39,7 +39,10 @@
 //  fn first_word(s: &str) -> &str {}
 // Then the compiler applies the first rule, which specifies that each parameter gets its own
 // lifetime. We'll call it 'a as usual, so now the signature is this :
-// fn first_word<'a>(s:&'a str) -> &str{}
+//  fn first_word<'a>(s:&'a str) -> &str{}
+// The second rule applies because there is exactly one input lifetime.
+// The second rule specifies that the lifetime of the one input parameter gets assigned to the
+// output lifetime, so the signature is now this :
 //
 // Main function
 fn main() {}
