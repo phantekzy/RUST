@@ -44,5 +44,7 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // other words, a function with one parameter gets one lifetime parameter: fn foo<'a>(x:&'a i32); a
 // function with two parameters gets two separate lifetime parameters: fn foo<'a,'b>(x:&'a i32 , y:&'b i32);
 // and so on.
+// The second rule is if there is exactly one input lifetime parameter, that lifetime is assigned to
+// all output lifetime parameters: fn foo<'a>(x:&'a i32) -> &'a i32.
 // Main function
 fn main() {}
