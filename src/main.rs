@@ -49,6 +49,7 @@
 //  signature.
 //  Let's look at another example, this time using the longest function that had no lifetime
 //  parameters when we started working with it in the past :
+fn longest(x: &str, y: &str) -> &str {}
 //
 // Main function
 fn main() {}
