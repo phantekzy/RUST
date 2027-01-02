@@ -52,5 +52,6 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // necessary.
 // Let's pretend we're the compiler. we'll apply  these rules to figure out what the lifetimes of
 // ther referenfces in the signature of the first_word function are.
+// The signature starts without any lifetimes associated with the referenfces :
 // Main function
 fn main() {}
