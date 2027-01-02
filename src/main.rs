@@ -29,6 +29,9 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // These aren't rules for programmers to follow; they're a set of particular cases that the compiler
 // will consider, and if our code fits these cases, we don't need to write the lifetimes explicitly.
 // The elision rules don't provide full inference. If Rust deterministically applies the rules but
-// there is still ambiguity as to what lifetimes the references have,
+// there is still ambiguity as to what lifetimes the references have, the compiler won't guess what
+// the lifetime of the remaining references should be. In this case, instead of guessing, the
+// compiler will give us an error that we can resolove by adding the lifetime annotations that
+// specify how the references relate to each other.
 // Main function
 fn main() {}
