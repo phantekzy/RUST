@@ -40,5 +40,8 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // apply to output lifetimes. If the compiler gets to the end of the three rules and there are still
 // references for which it can't figure out lifetimes, the compiler will stop with an error.
 // These rules apply to fn definitions as well impl blocks.
+// The first rule is that each parameter that is a reference gets its own lifetime parameter. In
+// other words, a function with one parameter gets one lifetime parameter: fn foo<'a>(x:&'a i32); a
+// function with two parameters gets two separate lifetime parameters: fn foo<'a,'b>(x:&'a i32 , y:&'b i32);
 // Main function
 fn main() {}
