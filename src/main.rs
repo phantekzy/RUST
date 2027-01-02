@@ -50,5 +50,7 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // &mut self because this is a method, the lifetime of self is assigned to all output lifetime
 // parameters. This third rule makes methods much nicer to read and write because fewer symbols are
 // necessary.
+// Let's pretend we're the compiler. we'll apply  these rules to figure out what the lifetimes of
+// ther referenfces in the signature of the first_word function are.
 // Main function
 fn main() {}
