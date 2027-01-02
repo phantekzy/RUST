@@ -59,6 +59,9 @@
 // the return type's lifetime is. This is why we got an error trying to compile the code in the
 // past. the compiler worked through the lifetime elision rules but still couldn't figure out all
 // the lifetimes of the references in the signature.
+// Because the third rule really only applies in method signatures, we'll look at lifetimes in that
+// context next to see why the third rule means we don't have to annotate lifetimes in method
+// signatures very often.
 //
 // Main function
 fn main() {}
