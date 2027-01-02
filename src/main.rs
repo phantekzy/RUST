@@ -33,5 +33,7 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // the lifetime of the remaining references should be. In this case, instead of guessing, the
 // compiler will give us an error that we can resolove by adding the lifetime annotations that
 // specify how the references relate to each other.
+// Lifetimes on functions or method parameters are called "input lifetimes" and lifetimes on return
+// values are called "output lifetimes".
 // Main function
 fn main() {}
