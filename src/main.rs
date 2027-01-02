@@ -43,5 +43,6 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // The first rule is that each parameter that is a reference gets its own lifetime parameter. In
 // other words, a function with one parameter gets one lifetime parameter: fn foo<'a>(x:&'a i32); a
 // function with two parameters gets two separate lifetime parameters: fn foo<'a,'b>(x:&'a i32 , y:&'b i32);
+// and so on.
 // Main function
 fn main() {}
