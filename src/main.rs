@@ -28,5 +28,7 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // The patterns programmed into Rust's analysis of references are called lifetime elision rules.
 // These aren't rules for programmers to follow; they're a set of particular cases that the compiler
 // will consider, and if our code fits these cases, we don't need to write the lifetimes explicitly.
+// The elision rules don't provide full inference. If Rust deterministically applies the rules but
+// there is still ambiguity as to what lifetimes the references have,
 // Main function
 fn main() {}
