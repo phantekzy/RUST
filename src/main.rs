@@ -55,7 +55,8 @@
 //  fn longest<'a>(x:&'a str , y: &'a str) -> &str{}
 // We can see that the second rule doesn't apply because there is more than one input lifetime. The
 // third rule doesn't apply either, because longest is a function rahter than a method, so none of
-// the parameters are self.
+// the parameters are self. After working through all three rules, we still haven't figured out what
+// the return type's lifetime is.
 //
 // Main function
 fn main() {}
