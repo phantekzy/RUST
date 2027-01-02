@@ -46,5 +46,9 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // and so on.
 // The second rule is if there is exactly one input lifetime parameter, that lifetime is assigned to
 // all output lifetime parameters: fn foo<'a>(x:&'a i32) -> &'a i32.
+// The third rule is if there are multiple input lifetime parameters, but one of them is &self or
+// &mut self because this is a method, the lifetime of self is assigned to all output lifetime
+// parameters. This third rule makes methods much nicer to read and write because fewer symbols are
+// necessary.
 // Main function
 fn main() {}
