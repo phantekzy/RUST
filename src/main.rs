@@ -47,6 +47,8 @@
 //  Now all the references in this function signature have lifetimes, and the compiler can continue
 //  its analysis without needing the programmer to annotate the lifetimes in this function
 //  signature.
+//  Let's look at another example, this time using the longest function that had no lifetime
+//  parameters when we started working with it in the past :
 //
 // Main function
 fn main() {}
