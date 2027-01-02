@@ -52,7 +52,7 @@
 //  fn longest(x: &str, y: &str) -> &str {}
 // Let's apply the first rule : each parameter gets its own lifetime. This time we have two
 // parameters instead of one, so we have two lifetimes :
-//  fn longest<'a>(x:&'a str , y: &'a str) -> &'a str{}
+//  fn longest<'a>(x:&'a str , y: &'a str) -> &str{}
 //
 // Main function
 fn main() {}
