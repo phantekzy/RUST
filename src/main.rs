@@ -35,5 +35,8 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // specify how the references relate to each other.
 // Lifetimes on functions or method parameters are called "input lifetimes" and lifetimes on return
 // values are called "output lifetimes".
+// The compiler uses three rrules to figure out what lifetimes references have when there aren't
+// explicit annotations. The first rule applies to input lifetimes, and the second and third rules
+// apply to output lifetimes.
 // Main function
 fn main() {}
