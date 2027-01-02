@@ -36,7 +36,7 @@
 // Let's pretend we're the compiler. we'll apply  these rules to figure out what the lifetimes of
 // ther referenfces in the signature of the first_word function are.
 // The signature starts without any lifetimes associated with the referenfces :
-//
+fn first_word(s: &str) -> &str {}
 //
 // Main function
 fn main() {}
