@@ -36,7 +36,10 @@
 // Let's pretend we're the compiler. we'll apply  these rules to figure out what the lifetimes of
 // ther referenfces in the signature of the first_word function are.
 // The signature starts without any lifetimes associated with the referenfces :
-fn first_word(s: &str) -> &str {}
+//  fn first_word(s: &str) -> &str {}
+// Then the compiler applies the first rule, which specifies that each parameter gets its own
+// lifetime. We'll call it 'a as usual, so now the signature is this :
+// fn first_word<'a>(s:&'a str) -> &str{}
 //
 // Main function
 fn main() {}
