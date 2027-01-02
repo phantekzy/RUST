@@ -37,6 +37,7 @@ fn first_word<'a>(s: &'a str) -> &'a str {}
 // values are called "output lifetimes".
 // The compiler uses three rrules to figure out what lifetimes references have when there aren't
 // explicit annotations. The first rule applies to input lifetimes, and the second and third rules
-// apply to output lifetimes.
+// apply to output lifetimes. If the compiler gets to the end of the three rules and there are still
+// references for which it can't figure out lifetimes, the compiler will stop with an error.
 // Main function
 fn main() {}
